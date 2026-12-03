@@ -1,0 +1,6 @@
+{
+  "name": "Dis-Chem Catalog AI",
+  "description": "AI product enrichment, standardization, SEO JSON-LD generation, duplicate checking, and human approval workflow for Dis-Chem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
